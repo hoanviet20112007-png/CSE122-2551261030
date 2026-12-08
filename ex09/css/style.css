@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 40px 20px;
+  display: grid;
+  place-items: center;
+  background: #eef3fb;
+  color: #333;
+  font-family: Arial, sans-serif;
+}
+
+.the-cv {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  width: min(860px, 100%);
+  overflow: hidden;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 14px 30px rgb(25 55 90 / 15%);
+}
+
+.cot-trai {
+  padding: 24px 20px;
+  background: linear-gradient(180deg, #1565c0, #0d3f7a);
+  color: #fff;
+  text-align: center;
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #fff;
+  color: #1565c0;
+  font-size: 34px;
+  font-weight: bold;
+}
+
+.cot-trai h1 {
+  margin: 0 0 4px;
+  font-size: 20px;
+}
+
+.chuc-danh {
+  margin: 0 0 22px;
+  font-size: 14px;
+}
+
+.lien-he {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+
+.lien-he li {
+  margin: 10px 0;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.cot-phai {
+  padding: 22px 25px;
+}
+
+.cot-phai section {
+  margin-bottom: 16px;
+}
+
+.cot-phai h2 {
+  margin: 0 0 8px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #e3ebf5;
+  color: #1565c0;
+  font-size: 17px;
+}
+
+.cot-phai p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.ky-nang {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  padding: 5px 13px;
+  border-radius: 999px;
+  background: #e4f0ff;
+  color: #174f91;
+  font-size: 13px;
+}
+
+.lien-ket a {
+  color: #1565c0;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  .the-cv {
+    grid-template-columns: 1fr;
+  }
+
+  .cot-trai {
+    padding: 24px;
+  }
+}
