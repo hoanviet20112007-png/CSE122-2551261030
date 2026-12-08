@@ -1,0 +1,140 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 24px;
+  display: grid;
+  place-items: center;
+  background: #eef2f8 url("../images/Nen.gif") repeat;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+.khung-bai {
+  width: min(420px, 100%);
+  padding: 28px 34px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 14px 35px rgb(15 23 42 / 16%);
+}
+
+.to-lich {
+  padding: 24px 12px;
+  border: 1px solid #ccc;
+  border-radius: 14px;
+  background: #fff;
+  text-align: center;
+}
+
+.nam {
+  color: #c62828;
+  font-size: 14px;
+}
+
+.thang,
+.thu {
+  color: #1565c0;
+  font-size: 18px;
+}
+
+.ngay {
+  color: #c62828;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.chao {
+  margin: 16px 0 24px;
+  color: #c62828;
+  font-size: 17px;
+  font-style: italic;
+  text-align: center;
+}
+
+#form-lich {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px 12px;
+  border: 2px solid #1565c0;
+  border-radius: 8px;
+}
+
+.truong-nhap {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.truong-nhap label {
+  font-size: 16px;
+}
+
+.truong-nhap input {
+  width: 100%;
+  min-width: 0;
+  height: 42px;
+  padding: 0 6px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font: inherit;
+  text-align: center;
+}
+
+#form-lich button {
+  flex: 0 0 60px;
+  min-height: 68px;
+  border: 0;
+  border-radius: 7px;
+  background: #546e7a;
+  color: #fff;
+  font: inherit;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+#form-lich button:hover {
+  background: #455a64;
+}
+
+.thong-bao {
+  margin: 10px 0 0;
+  color: #c62828;
+  font-size: 14px;
+  text-align: center;
+}
+
+.thong-bao:empty {
+  display: none;
+}
+
+@media (max-width: 460px) {
+  body {
+    padding: 16px;
+  }
+
+  .khung-bai {
+    padding: 20px;
+  }
+
+  #form-lich {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    padding: 14px 10px;
+  }
+
+  #form-lich button {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-height: 46px;
+  }
+}
