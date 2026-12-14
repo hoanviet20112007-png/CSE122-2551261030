@@ -31,7 +31,7 @@ Open `index.html` in Chrome or Edge. No dependency, no build step, works offline
 
 ## Screenshot
 
-![ex01 result](screenshot.png)
+![ex01 result](images/ket-qua.png)
 
 *Figure: ex01 rendered in Chrome at a desktop window width.*
 
