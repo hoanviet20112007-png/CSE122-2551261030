@@ -30,7 +30,7 @@ Open `index.html` in Chrome or Edge. No dependency, no build step, works offline
 
 ## Screenshot
 
-![ex03 result](images/Screenshot%202026-12-14%20232914.png)
+![ex03 result](images/ket_qua.png)
 
 *Figure: ex03 rendered in Chrome at a desktop window width.*
 
