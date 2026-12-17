@@ -15,7 +15,7 @@ body {
     max-width: 860px;
     background-color: #FFFFFF;
     margin: 0 auto;
-    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
 }
 
 header {
@@ -40,27 +40,28 @@ header h1 {
 }
 
 .phan-than {
+    display: flex;
+    gap: 0;
     padding: 20px;
 }
 
-.cot-phai {
-    float: right;
-    width: 50%;
+.cot-trai {
+    flex: 1;
     padding-right: 20px;
-    border-left: 1px solid #e9e9e9;
-    margin-bottom: 15px;
+    border-right: 1px solid #e9e9e9;
 }
 
-.cot-phai img {
+.cot-trai img {
     float: right;
     width: 170px;
+    max-width: 100%;
+    height: auto;
     margin: 0 0 10px 14px;
 }
 
-.cot-trai {
-    clear: both;
-    width: 55%;
-    padding-right: 24px;
+.cot-phai {
+    flex: 1;
+    padding-left: 20px;
 }
 
 .muc-chinh {
@@ -91,4 +92,26 @@ ul {
 
 li {
     margin-bottom: 6px;
+}
+
+@media (max-width: 768px) {
+    .phan-than {
+        flex-direction: column;
+    }
+
+    .cot-trai {
+        padding-right: 0;
+        padding-bottom: 16px;
+        margin-bottom: 16px;
+        border-right: none;
+        border-bottom: 1px solid #e9e9e9;
+    }
+
+    .cot-trai img {
+        width: 140px;
+    }
+
+    .cot-phai {
+        padding-left: 0;
+    }
 }

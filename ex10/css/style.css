@@ -1,3 +1,8 @@
+:root {
+  --primary: #0f766e;
+  --muted-bg: #e2e8f0;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -23,7 +28,7 @@ body {
 
 .the-form header {
   padding: 20px 26px;
-  background: #0f766e;
+  background: var(--primary);
   color: #fff;
 }
 
@@ -86,7 +91,7 @@ input:focus,
 select:focus,
 textarea:focus {
   outline: 2px solid #9bd6d0;
-  border-color: #0f766e;
+  border-color: var(--primary);
 }
 
 .full-width {
@@ -94,26 +99,20 @@ textarea:focus {
 }
 
 .consent {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 16px minmax(0, 1fr);
-  column-gap: 12px;
+  display: flex;
   align-items: center;
+  gap: 10px;
   padding: 3px 0;
 }
 
 .consent input {
-  grid-column: 2;
-  justify-self: center;
   width: 16px;
   height: 16px;
   margin: 0;
-  accent-color: #0f766e;
+  accent-color: var(--primary);
 }
 
 .consent label {
-  grid-column: 3;
-  justify-self: end;
-  max-width: 190px;
   line-height: 1.4;
 }
 
@@ -127,7 +126,7 @@ textarea:focus {
   padding: 0 23px;
   border: 0;
   border-radius: 7px;
-  background: #0f766e;
+  background: var(--primary);
   color: #fff;
   font: inherit;
   font-weight: 700;
@@ -135,7 +134,7 @@ textarea:focus {
 }
 
 .form-actions .reset-button {
-  background: #e2e8f0;
+  background: var(--muted-bg);
   color: #34445b;
 }
 

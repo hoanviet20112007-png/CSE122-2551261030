@@ -10,7 +10,7 @@ body {
     max-width: 800px; 
 }
 
-.h1 {
+h1 {
     color: #E65100;
     font-size: 26px;
     text-align: center;
@@ -49,9 +49,9 @@ tbody td {
     border-bottom: 1px solid #E0D6C2;
 }
 
-th:first-child , tr:first-child {
+th:first-child, td:first-child {
     width: 60px;
-    text-align: left;
+    text-align: center;
 }
 th:last-child, td:last-child {
     text-align: left;
