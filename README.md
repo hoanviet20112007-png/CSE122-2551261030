@@ -46,6 +46,7 @@ https://hoanviet20112007-png.github.io/CSE122-2551261030/exNN/
 | [ex12](ex12) | Perpetual calendar with form and `Date` calculation | Yes |
 | [ex13](ex13) | Real-time digital clock with GIF digits and `setInterval` | Yes |
 | [ex14](ex14) | 6 natural wonders card grid rendered from JS data | No |
+| [ex15](ex15) | Pocket calculator with CSS Grid and safe expression parser | Yes |
 
 ## Screenshot
 

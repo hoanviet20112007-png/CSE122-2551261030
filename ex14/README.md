@@ -5,7 +5,7 @@
 A Vietnamese natural wonders showcase rendered as a centered `1000px` 3-column × 2-row CSS Grid. The exercise practises rendering DOM cards from a JavaScript array of objects, CSS Grid layout, image accent borders, CSS variables, and responsive breakpoints.
 
 - `<main class="khung-trang">` wraps `<header>` (`#2E7D32` background, `#FFEB3B` centered title), `<p class="dan-nhap">` (italic `#1b5e20` lead with bottom divider `#e0e6df`), and `<div class="luoi-ky-quan" id="luoi-ky-quan">`.
-- `js/script.js` stores the 6 natural wonders in `kyQuanList` and renders each `<article class="the">` card into `#luoi-ky-quan`.
+- `js/script.js` stores the 6 natural wonders in `WONDERS` and renders each `<article class="the">` card into `#luoi-ky-quan`.
 - Each `.the` card has a `150px` tall `object-fit: cover` image with a `3px solid #2E7D32` bottom border, numbered heading (`1.`–`6.`), and description.
 - Colours are declared once in `:root`: `--green-primary`, `--green-dark`, `--yellow-title`, `--border-light`, `--page-bg`, `--card-bg`, `--text-body`.
 - `@media (max-width: 768px)` switches the grid to 2 columns, and `@media (max-width: 520px)` switches it to 1 column.
