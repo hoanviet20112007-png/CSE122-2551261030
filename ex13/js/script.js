@@ -1,39 +1,45 @@
-function anhSo(so) {
-    return "images/0" + so + ".gif";
-}
+const els = {
+    gioChuc: document.getElementById("gio-chuc"),
+    gioDonVi: document.getElementById("gio-don-vi"),
+    phutChuc: document.getElementById("phut-chuc"),
+    phutDonVi: document.getElementById("phut-don-vi"),
+    giayChuc: document.getElementById("giay-chuc"),
+    giayDonVi: document.getElementById("giay-don-vi"),
+    loiChao: document.getElementById("loi-chao")
+};
 
-function layLoiChao(gio) {
+const anhSo = (so) => `images/0${so}.gif`;
+
+const capNhatSo = (el, so) => {
+    el.src = anhSo(so);
+    el.alt = String(so);
+};
+
+const layLoiChao = (gio) => {
     if (gio < 12) {
-        return "Chào buổi sáng";
+        return "Chào buổi sáng!";
     }
     if (gio < 18) {
-        return "Chào buổi chiều";
+        return "Chào buổi chiều!";
     }
-    return "Chào buổi tối";
-}
+    return "Chào buổi tối!";
+};
 
-function capNhat() {
-    var now = new Date();
-    var gio = now.getHours();
-    var phut = now.getMinutes();
-    var giay = now.getSeconds();
+const capNhat = () => {
+    const now = new Date();
+    const gio = now.getHours();
+    const phut = now.getMinutes();
+    const giay = now.getSeconds();
 
-    var gioChuc = Math.floor(gio / 10);
-    var gioDonVi = gio % 10;
-    var phutChuc = Math.floor(phut / 10);
-    var phutDonVi = phut % 10;
-    var giayChuc = Math.floor(giay / 10);
-    var giayDonVi = giay % 10;
+    capNhatSo(els.gioChuc, Math.floor(gio / 10));
+    capNhatSo(els.gioDonVi, gio % 10);
+    capNhatSo(els.phutChuc, Math.floor(phut / 10));
+    capNhatSo(els.phutDonVi, phut % 10);
+    capNhatSo(els.giayChuc, Math.floor(giay / 10));
+    capNhatSo(els.giayDonVi, giay % 10);
 
-    document.getElementById("gio-chuc").src = anhSo(gioChuc);
-    document.getElementById("gio-don-vi").src = anhSo(gioDonVi);
-    document.getElementById("phut-chuc").src = anhSo(phutChuc);
-    document.getElementById("phut-don-vi").src = anhSo(phutDonVi);
-    document.getElementById("giay-chuc").src = anhSo(giayChuc);
-    document.getElementById("giay-don-vi").src = anhSo(giayDonVi);
-
-    document.getElementById("loi-chao").textContent = layLoiChao(gio);
-}
+    els.loiChao.textContent = layLoiChao(gio);
+};
 
 capNhat();
 setInterval(capNhat, 1000);
