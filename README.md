@@ -47,6 +47,7 @@ https://hoanviet20112007-png.github.io/CSE122-2551261030/exNN/
 | [ex13](ex13) | Real-time digital clock with GIF digits and `setInterval` | Yes |
 | [ex14](ex14) | 6 natural wonders card grid rendered from JS data | No |
 | [ex15](ex15) | Pocket calculator with CSS Grid and safe expression parser | Yes |
+| [ex16](ex16) | To-do list app with state array and DOM manipulation | Yes |
 
 ## Screenshot
 
