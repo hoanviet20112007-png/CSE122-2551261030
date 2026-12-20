@@ -1,0 +1,142 @@
+:root {
+    --page-bg: #fff7ed;
+    --card-bg: #FFFFFF;
+    --card-border: #fed7aa;
+    --primary: #c2410c;
+    --on-primary: #FFFFFF;
+    --label-text: #374151;
+    --muted-text: #6B7280;
+    --input-border: #D1D5DB;
+    --err: #dc2626;
+    --err-bg: #fef2f2;
+    --ok: #16a34a;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 32px 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--page-bg);
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--label-text);
+}
+
+main {
+    width: 100%;
+    max-width: 560px;
+}
+
+.the-dk {
+    width: 100%;
+    padding: 26px 28px;
+    background-color: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    box-shadow: 0 10px 28px rgba(194, 65, 12, 0.08);
+}
+
+header {
+    margin-bottom: 20px;
+}
+
+header h1 {
+    margin: 0 0 6px;
+    color: var(--primary);
+    font-size: 24px;
+}
+
+header p {
+    margin: 0;
+    color: var(--muted-text);
+    font-size: 14px;
+}
+
+.truong {
+    margin-bottom: 16px;
+}
+
+.truong label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.truong input {
+    width: 100%;
+    height: 44px;
+    padding: 0 14px;
+    border: 1px solid var(--input-border);
+    border-radius: 8px;
+    background-color: var(--card-bg);
+    font: inherit;
+    font-size: 15px;
+    outline: none;
+}
+
+.truong input.loi {
+    border: 2px solid var(--err);
+    background-color: var(--err-bg);
+}
+
+.truong input.ok {
+    border: 2px solid var(--ok);
+    background-color: var(--card-bg);
+}
+
+.tb {
+    margin-top: 6px;
+    min-height: 18px;
+    font-size: 13px;
+}
+
+.tb.loi {
+    color: var(--err);
+}
+
+.tb.ok {
+    color: var(--ok);
+}
+
+button[type="submit"] {
+    width: 100%;
+    height: 46px;
+    margin-top: 6px;
+    border: 0;
+    border-radius: 8px;
+    background-color: var(--primary);
+    color: var(--on-primary);
+    font: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    filter: brightness(1.08);
+}
+
+.tb-chung {
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    color: var(--ok);
+}
+
+@media (max-width: 520px) {
+    body {
+        padding: 16px 10px;
+    }
+
+    .the-dk {
+        padding: 20px 18px;
+    }
+}
