@@ -4,7 +4,7 @@ Coursework archive for the subject *Phát triển ứng dụng web cơ bản* (C
 
 ## Description
 
-The thirteen exercises form a progressive series: static text and image layout, lists, tables, anchor navigation, Flexbox, forms, figures, and finally DOM events and timers. The code is plain HTML5, CSS3, and vanilla JavaScript — no framework, no build step.
+The thirty exercises form a progressive series: static text and image layout, lists, tables, anchor navigation, Flexbox, forms, figures, DOM events, CSS Grid, Bootstrap, and interactive components. The code is plain HTML5, CSS3, and vanilla JavaScript — no framework, no build step.
 
 Repository rules applied to every exercise folder:
 
@@ -49,6 +49,19 @@ https://hoanviet20112007-png.github.io/CSE122-2551261030/exNN/
 | [ex15](ex15) | Pocket calculator with CSS Grid and safe expression parser | Yes |
 | [ex16](ex16) | To-do list app with state array and DOM manipulation | Yes |
 | [ex17](ex17) | Account registration with live JS form validation | Yes |
+| [ex18](ex18) | Culinary article with 2:1 CSS Grid and specialties sidebar | No |
+| [ex19](ex19) | Mũi Né 2-column landmark page | No |
+| [ex20](ex20) | CSS3 & SVG filter lab | Yes |
+| [ex21](ex21) | 4-area portal layout with CSS Grid Areas | No |
+| [ex22](ex22) | Light / Dark theme toggle (CSS Variables & JS) | Yes |
+| [ex23](ex23) | Photo gallery with hover zoom | No |
+| [ex24](ex24) | 3-tier pricing table (Pure CSS) | No |
+| [ex25](ex25) | Bootstrap travel page (Navbar & Grid) | No |
+| [ex26](ex26) | Web programming club registration form (Bootstrap) | Yes |
+| [ex27](ex27) | Travel destinations with Card, Dialog & Accordion (Bootstrap) | Yes |
+| [ex28](ex28) | Destination Carousel & Tabs (Bootstrap) | Yes |
+| [ex29](ex29) | Student grades table & pagination (Bootstrap) | Yes |
+| [ex30](ex30) | Admin Dashboard (Bootstrap) | Yes |
 
 ## Screenshot
 
