@@ -32,7 +32,7 @@ Open `index.html` in Chrome or Edge. No dependency, no build step, works offline
 
 ## Screenshot
 
-![ex15 result](images/ket-qua%20.png)
+![ex15 result](images/ket-qua.png)
 
 *Figure: ex15 rendered in Chrome at a desktop window width.*
 
