@@ -1,4 +1,4 @@
-# ex26 — Web Programming Club Registration Form (Bootstrap 6)
+﻿# ex26 — Web Programming Club Registration Form (Bootstrap 6)
 
 ## Description
 
@@ -36,8 +36,8 @@ ex26/
 ## Installation & Run
 
 ```bash
-git clone https://github.com/phhuhoangthanh-tech/cse122-2551261067.git
-cd cse122-2551261067/ex26
+git clone https://github.com/hoanviet20112007-png/CSE122-2551261030.git
+cd CSE122-2551261030/ex26
 ```
 
 Open `index.html` in Chrome or Edge with internet access (loads Bootstrap
@@ -57,8 +57,7 @@ to reset and hide the alert.
 
 ## Author & Contact
 
-- **Name:** Hoang Thanh Phu
-- **Student ID:** 2551261067
-- **Email:** phhuhoangthanh@gmail.com
+- **Name:** Nguyễn Việt Hoàn
+- **Student ID:** 2551261030
 - **Course:** CSE122 — Fundamental Web Application Development
-- **GitHub:** https://github.com/phhuhoangthanh-tech
+- **GitHub:** https://github.com/hoanviet20112007-png

@@ -1,4 +1,4 @@
-# ex23 — Photo Gallery with Hover Zoom
+﻿# ex23 — Photo Gallery with Hover Zoom
 
 ## Description
 
@@ -38,8 +38,8 @@ ex23/
 ## Installation & Run
 
 ```bash
-git clone https://github.com/phhuhoangthanh-tech/cse122-2551261067.git
-cd cse122-2551261067/ex23
+git clone https://github.com/hoanviet20112007-png/CSE122-2551261030.git
+cd CSE122-2551261030/ex23
 ```
 
 Open `index.html` in Chrome or Edge. No build step and no external libraries.
@@ -57,8 +57,7 @@ effect while keeping the gradient caption pinned at the bottom.
 
 ## Author & Contact
 
-- **Name:** Hoang Thanh Phu
-- **Student ID:** 2551261067
-- **Email:** phhuhoangthanh@gmail.com
+- **Name:** Nguyễn Việt Hoàn
+- **Student ID:** 2551261030
 - **Course:** CSE122 — Fundamental Web Application Development
-- **GitHub:** https://github.com/phhuhoangthanh-tech
+- **GitHub:** https://github.com/hoanviet20112007-png

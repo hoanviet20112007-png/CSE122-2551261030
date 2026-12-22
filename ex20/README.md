@@ -1,4 +1,4 @@
-# ex20 — CSS3 & SVG Filter Lab
+﻿# ex20 — CSS3 & SVG Filter Lab
 
 ## Description
 
@@ -33,8 +33,8 @@ ex20/
 ## Installation & Run
 
 ```bash
-git clone https://github.com/phhuhoangthanh-tech/cse122-2551261067.git
-cd cse122-2551261067/ex20
+git clone https://github.com/hoanviet20112007-png/CSE122-2551261030.git
+cd CSE122-2551261030/ex20
 ```
 
 Open `index.html` in Chrome or Edge. No build step and no JavaScript required.
@@ -52,8 +52,7 @@ apply the corresponding CSS3/SVG effect to `hoahong.gif`.
 
 ## Author & Contact
 
-- **Name:** Hoang Thanh Phu
-- **Student ID:** 2551261067
-- **Email:** phhuhoangthanh@gmail.com
+- **Name:** Nguyễn Việt Hoàn
+- **Student ID:** 2551261030
 - **Course:** CSE122 — Fundamental Web Application Development
-- **GitHub:** https://github.com/phhuhoangthanh-tech
+- **GitHub:** https://github.com/hoanviet20112007-png

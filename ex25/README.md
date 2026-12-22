@@ -1,4 +1,4 @@
-# ex25 — Bootstrap Travel Page (Navbar & Grid)
+﻿# ex25 — Bootstrap Travel Page (Navbar & Grid)
 
 ## Description
 
@@ -31,8 +31,8 @@ panel and three destination cards on the 12-column grid.
 ## Installation & Run
 
 ```bash
-git clone https://github.com/phhuhoangthanh-tech/cse122-2551261067.git
-cd cse122-2551261067/ex25
+git clone https://github.com/hoanviet20112007-png/CSE122-2551261030.git
+cd CSE122-2551261030/ex25
 ```
 
 Open `index.html` in Chrome or Edge. The page needs an internet connection the
@@ -56,8 +56,7 @@ first time because Bootstrap is fetched from the CDN.
 
 ## Author & Contact
 
-- **Name:** Hoang Thanh Phu
-- **Student ID:** 2551261067
-- **Email:** phhuhoangthanh@gmail.com
+- **Name:** Nguyễn Việt Hoàn
+- **Student ID:** 2551261030
 - **Course:** CSE122 — Fundamental Web Application Development
-- **GitHub:** https://github.com/phhuhoangthanh-tech
+- **GitHub:** https://github.com/hoanviet20112007-png

@@ -1,4 +1,4 @@
-# ex24 — 3-Tier Pricing Table (Pure CSS)
+﻿# ex24 — 3-Tier Pricing Table (Pure CSS)
 
 ## Description
 
@@ -32,8 +32,8 @@ ex24/
 ## Installation & Run
 
 ```bash
-git clone https://github.com/phhuhoangthanh-tech/cse122-2551261067.git
-cd cse122-2551261067/ex24
+git clone https://github.com/hoanviet20112007-png/CSE122-2551261030.git
+cd CSE122-2551261030/ex24
 ```
 
 Open `index.html` in Chrome or Edge. No build step and no external libraries.
@@ -51,8 +51,7 @@ subtle lift animation, and resize below `768px` to verify the stacked layout.
 
 ## Author & Contact
 
-- **Name:** Hoang Thanh Phu
-- **Student ID:** 2551261067
-- **Email:** phhuhoangthanh@gmail.com
+- **Name:** Nguyễn Việt Hoàn
+- **Student ID:** 2551261030
 - **Course:** CSE122 — Fundamental Web Application Development
-- **GitHub:** https://github.com/phhuhoangthanh-tech
+- **GitHub:** https://github.com/hoanviet20112007-png
