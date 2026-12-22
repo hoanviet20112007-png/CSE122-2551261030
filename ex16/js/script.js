@@ -27,7 +27,10 @@ const renderDanhSach = () => {
 
         const oKiem = document.createElement("span");
         oKiem.className = "o-kiem";
-        oKiem.setAttribute("aria-hidden", "true");
+        oKiem.setAttribute("role", "checkbox");
+        oKiem.setAttribute("tabindex", "0");
+        oKiem.setAttribute("aria-checked", viec.done ? "true" : "false");
+        oKiem.setAttribute("aria-label", `Đánh dấu hoàn thành: ${viec.ten}`);
 
         const tenViec = document.createElement("span");
         tenViec.className = "ten-viec";
@@ -70,6 +73,27 @@ listEl.addEventListener("click", (e) => {
         }
     }
     renderDanhSach();
+});
+
+listEl.addEventListener("keydown", (e) => {
+    if (e.key !== "Enter" && e.key !== " ") {
+        return;
+    }
+    const oKiem = e.target.closest(".o-kiem");
+    if (!oKiem) {
+        return;
+    }
+    e.preventDefault();
+    const li = oKiem.closest("li");
+    if (!li) {
+        return;
+    }
+    const id = Number(li.dataset.id);
+    const item = danhSachViec.find((v) => v.id === id);
+    if (item) {
+        item.done = !item.done;
+        renderDanhSach();
+    }
 });
 
 renderDanhSach();
