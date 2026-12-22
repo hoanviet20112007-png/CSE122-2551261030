@@ -76,9 +76,16 @@ header p {
     border: 1px solid var(--input-border);
     border-radius: 8px;
     background-color: var(--card-bg);
+    color: var(--label-text);
     font: inherit;
     font-size: 15px;
     outline: none;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.truong input:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
 }
 
 .truong input.loi {
@@ -129,6 +136,24 @@ button[type="submit"]:hover {
     font-weight: bold;
     text-align: center;
     color: var(--ok);
+}
+
+.tb-chung.loi {
+    color: var(--err);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-bg: #0f172a;
+        --card-bg: #1e293b;
+        --card-border: #334155;
+        --primary: #fb923c;
+        --on-primary: #0f172a;
+        --label-text: #e2e8f0;
+        --muted-text: #94a3b8;
+        --input-border: #475569;
+        --err-bg: #450a0a;
+    }
 }
 
 @media (max-width: 520px) {

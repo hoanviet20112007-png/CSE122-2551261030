@@ -14,9 +14,15 @@ const tbEls = {
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
+const xoaThongBaoChung = () => {
+    tbChungEl.textContent = "";
+    tbChungEl.classList.remove("loi");
+};
+
 const setTrangThai = (inputEl, tbEl, hopLe, lyDo = "") => {
     inputEl.classList.remove("ok", "loi");
     tbEl.classList.remove("ok", "loi");
+    inputEl.setAttribute("aria-invalid", hopLe ? "false" : "true");
 
     if (hopLe) {
         inputEl.classList.add("ok");
@@ -71,15 +77,28 @@ const kiemTraXacNhan = () => {
     return setTrangThai(xacNhanEl, tbEls.xacNhan, true);
 };
 
-hoTenEl.addEventListener("input", kiemTraHoTen);
-emailEl.addEventListener("input", kiemTraEmail);
+hoTenEl.addEventListener("input", () => {
+    xoaThongBaoChung();
+    kiemTraHoTen();
+});
+
+emailEl.addEventListener("input", () => {
+    xoaThongBaoChung();
+    kiemTraEmail();
+});
+
 matKhauEl.addEventListener("input", () => {
+    xoaThongBaoChung();
     kiemTraMatKhau();
     if (xacNhanEl.value) {
         kiemTraXacNhan();
     }
 });
-xacNhanEl.addEventListener("input", kiemTraXacNhan);
+
+xacNhanEl.addEventListener("input", () => {
+    xoaThongBaoChung();
+    kiemTraXacNhan();
+});
 
 formEl.addEventListener("submit", (e) => {
     e.preventDefault();
@@ -89,8 +108,10 @@ formEl.addEventListener("submit", (e) => {
     const ok4 = kiemTraXacNhan();
 
     if (ok1 && ok2 && ok3 && ok4) {
+        tbChungEl.classList.remove("loi");
         tbChungEl.textContent = "✓ Đăng ký tài khoản thành công!";
     } else {
-        tbChungEl.textContent = "";
+        tbChungEl.classList.add("loi");
+        tbChungEl.textContent = "✗ Vui lòng kiểm tra lại các trường được đánh dấu đỏ.";
     }
 });
