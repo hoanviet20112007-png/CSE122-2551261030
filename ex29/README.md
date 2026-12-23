@@ -54,5 +54,6 @@ and click **1**, **2**, **3**, **Trước**, or **Sau** to switch pagination sta
 
 - **Name:** Nguyễn Việt Hoàn
 - **Student ID:** 2551261030
+- **University:** Thuy Loi University (TLU)
 - **Course:** CSE122 — Fundamental Web Application Development
 - **GitHub:** https://github.com/hoanviet20112007-png
