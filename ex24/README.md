@@ -53,5 +53,6 @@ subtle lift animation, and resize below `768px` to verify the stacked layout.
 
 - **Name:** Nguyễn Việt Hoàn
 - **Student ID:** 2551261030
+- **University:** Thuy Loi University (TLU)
 - **Course:** CSE122 — Fundamental Web Application Development
 - **GitHub:** https://github.com/hoanviet20112007-png
