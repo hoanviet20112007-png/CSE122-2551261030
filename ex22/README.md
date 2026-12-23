@@ -13,8 +13,9 @@ JavaScript.
 - Header `.thanh-dau` pairs the title with the pill toggle button `.cong-gat`
   (`64px × 32px`, `aria-pressed`) and sliding knob `.cham-tron`.
 - `js/script.js` toggles `body.toi`, persists the choice in `localStorage`
-  (with safe `try/catch` fallback), updates `aria-pressed`, and refreshes the
-  status paragraph (`#trang-thai`, `role="status"`, `aria-live="polite"`).
+  (with safe `try/catch` and `prefers-color-scheme: dark` fallback), updates
+  `aria-pressed`, and refreshes the status paragraph (`#trang-thai`,
+  `role="status"`, `aria-live="polite"`).
 - Responsive mobile breakpoint at `480px` and
   `@media (prefers-reduced-motion: reduce)`.
 
@@ -56,5 +57,6 @@ press `Space`/`Enter`) to switch between Light and Dark themes.
 
 - **Name:** Nguyễn Việt Hoàn
 - **Student ID:** 2551261030
+- **University:** Thuy Loi University (TLU)
 - **Course:** CSE122 — Fundamental Web Application Development
 - **GitHub:** https://github.com/hoanviet20112007-png
