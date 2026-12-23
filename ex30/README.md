@@ -54,5 +54,6 @@ to verify the stacked sidebar and single-column KPI cards.
 
 - **Name:** Nguyễn Việt Hoàn
 - **Student ID:** 2551261030
+- **University:** Thuy Loi University (TLU)
 - **Course:** CSE122 — Fundamental Web Application Development
 - **GitHub:** https://github.com/hoanviet20112007-png
