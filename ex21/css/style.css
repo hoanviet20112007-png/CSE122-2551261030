@@ -7,7 +7,7 @@
     --brand-white: #ffffff;
     --menu-hover-bg: rgba(255, 255, 255, 0.14);
     --bar-yellow: #fef08a;
-    --bar-text: #713f12;
+    --bar-text: #000000;
     --box-border: #d1d5db;
     --demo-bg: #f9fafb;
     --focus-ring: #fde047;
@@ -165,6 +165,7 @@ body {
     border: 1px solid var(--box-border);
     border-radius: 6px;
     padding: 16px;
+    font-weight: 700;
 }
 
 .khung-de p {
@@ -172,14 +173,12 @@ body {
 }
 
 .the-minh-hoa {
-    background-color: var(--demo-bg);
-    border: 1px solid var(--box-border);
-    border-radius: 6px;
-    padding: 18px 14px;
+    padding: 8px 14px 4px;
     text-align: center;
     display: flex;
     flex-direction: column;
     gap: 4px;
+    font-weight: 700;
 }
 
 .quang-cao {
