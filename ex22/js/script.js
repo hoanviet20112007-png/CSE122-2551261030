@@ -4,10 +4,14 @@ const STORAGE_KEY = "cse122-ex22-theme";
 
 function readSavedTheme() {
     try {
-        return localStorage.getItem(STORAGE_KEY) === "dark";
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved === "dark" || saved === "light") {
+            return saved === "dark";
+        }
     } catch {
-        return false;
+        // Ignore storage errors in restricted browsing contexts.
     }
+    return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
 }
 
 function saveTheme(isDark) {
