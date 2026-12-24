@@ -10,3 +10,7 @@ html {
     height: var(--card-img-height);
     object-fit: cover;
 }
+
+:is(a, button):focus-visible {
+    outline-offset: 2px;
+}
