@@ -11,7 +11,7 @@
 </head>
 
 <body id="top" class="bg-1 d-flex flex-column min-vh-100">
-    <nav class="navbar lg:navbar-expand bg-primary" data-bs-theme="dark">
+    <nav class="navbar lg:navbar-expand bg-primary" data-bs-theme="dark" aria-label="Điều hướng chính">
         <div class="container">
             <a class="navbar-brand fw-bold" href="#top">CSE.TLU Travel</a>
 
@@ -50,11 +50,11 @@
 
         <section class="row g-7" id="diem-den" aria-label="Danh sách điểm đến nổi bật">
             <div class="md:col-4">
-                <article class="card h-100 shadow-sm">
+                <article class="card h-100 shadow-sm" aria-labelledby="card-halong">
                     <img src="images/1-vinh-ha-long.jpg" class="card-img-top"
                         alt="Vịnh Hạ Long với hàng nghìn đảo đá vôi" width="264" height="148" decoding="async">
                     <div class="card-body">
-                        <h5 class="card-title">Vịnh Hạ Long</h5>
+                        <h5 class="card-title" id="card-halong">Vịnh Hạ Long</h5>
                         <p class="card-text fg-3">Kỳ quan thiên nhiên thế giới với hàng nghìn đảo đá vôi.</p>
                         <a href="#top" class="btn-outline theme-primary btn-sm align-self-start">Xem thêm</a>
                     </div>
@@ -62,11 +62,11 @@
             </div>
 
             <div class="md:col-4">
-                <article class="card h-100 shadow-sm">
+                <article class="card h-100 shadow-sm" aria-labelledby="card-bangioc">
                     <img src="images/3-thac-ban-gioc.jpg" class="card-img-top"
                         alt="Thác Bản Giốc hùng vĩ vùng biên giới phía Bắc" width="186" height="148" decoding="async">
                     <div class="card-body">
-                        <h5 class="card-title">Thác Bản Giốc</h5>
+                        <h5 class="card-title" id="card-bangioc">Thác Bản Giốc</h5>
                         <p class="card-text fg-3">Thác nước hùng vĩ bậc nhất vùng biên giới phía Bắc.</p>
                         <a href="#top" class="btn-outline theme-primary btn-sm align-self-start">Xem thêm</a>
                     </div>
@@ -74,11 +74,11 @@
             </div>
 
             <div class="md:col-4">
-                <article class="card h-100 shadow-sm">
+                <article class="card h-100 shadow-sm" aria-labelledby="card-fansipan">
                     <img src="images/4-fansipan.jpg" class="card-img-top"
                         alt="Đỉnh Fansipan giữa biển mây Tây Bắc" width="242" height="148" decoding="async">
                     <div class="card-body">
-                        <h5 class="card-title">Đỉnh Fansipan</h5>
+                        <h5 class="card-title" id="card-fansipan">Đỉnh Fansipan</h5>
                         <p class="card-text fg-3">Nóc nhà Đông Dương giữa biển mây Tây Bắc.</p>
                         <a href="#top" class="btn-outline theme-primary btn-sm align-self-start">Xem thêm</a>
                     </div>
