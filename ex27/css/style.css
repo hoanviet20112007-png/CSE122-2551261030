@@ -1,8 +1,10 @@
 :root {
     --card-img-height: 175px;
+    --card-img-height-mobile: 160px;
     --dark-page-bg: #121518;
     --dark-surface: #1c2128;
     --dark-text: #e6edf3;
+    --dark-muted: #9ca3af;
     --dark-border: #30363d;
 }
 
@@ -22,11 +24,15 @@
     }
 
     .card-img-top {
-        height: 160px;
+        height: var(--card-img-height-mobile);
     }
 }
 
 @media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+    }
+
     body {
         background-color: var(--dark-page-bg);
         color: var(--dark-text);
@@ -38,6 +44,10 @@
         background-color: var(--dark-surface);
         color: var(--dark-text);
         border-color: var(--dark-border);
+    }
+
+    .fg-3 {
+        color: var(--dark-muted);
     }
 }
 
