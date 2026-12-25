@@ -1,5 +1,11 @@
 :root {
     --card-img-height: 180px;
+    --card-img-height-mobile: 160px;
+    --dark-page-bg: #121518;
+    --dark-surface: #1c2128;
+    --dark-text: #e6edf3;
+    --dark-muted: #9ca3af;
+    --dark-border: #30363d;
 }
 
 html {
@@ -13,4 +19,46 @@ html {
 
 :is(a, button):focus-visible {
     outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+    .card-img-top {
+        height: var(--card-img-height-mobile);
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+    }
+
+    body {
+        background-color: var(--dark-page-bg);
+        color: var(--dark-text);
+    }
+
+    .bg-white,
+    .card,
+    .drawer {
+        background-color: var(--dark-surface);
+        color: var(--dark-text);
+        border-color: var(--dark-border);
+    }
+
+    .fg-3 {
+        color: var(--dark-muted);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
 }
