@@ -3,6 +3,7 @@
     --dark-surface: #1c2128;
     --dark-text: #e6edf3;
     --dark-border: #30363d;
+    --dark-stripe: #222831;
 }
 
 .page-link:focus-visible {
@@ -21,12 +22,30 @@
 }
 
 @media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+    }
+
     body {
         background-color: var(--dark-page-bg);
         color: var(--dark-text);
     }
 
     .card {
+        background-color: var(--dark-surface);
+        color: var(--dark-text);
+        border-color: var(--dark-border);
+    }
+
+    .table {
+        --bs-table-bg: var(--dark-surface);
+        --bs-table-color: var(--dark-text);
+        --bs-table-striped-bg: var(--dark-stripe);
+        --bs-table-border-color: var(--dark-border);
+        color: var(--dark-text);
+    }
+
+    .page-item:not(.active) .page-link {
         background-color: var(--dark-surface);
         color: var(--dark-text);
         border-color: var(--dark-border);
