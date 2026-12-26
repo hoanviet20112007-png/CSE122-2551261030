@@ -8,13 +8,14 @@ and interactive pagination built with **Bootstrap 6 (`6.0.0-alpha.2`)**.
 - Card header pairs *Bảng kết quả học tập* (`<h4>`) with the semester badge
   `badge badge-lg theme-primary` (*Học kỳ 2 - 2026*).
 - Keyboard-scrollable `.table-responsive` region (`role="region"`,
-  `tabindex="0"`) around `.table.table-striped.table-hover.align-middle`
-  with `<thead data-bs-theme="dark">`, six `th[scope="col"]` columns, and five
-  student rows (`2251172001`–`2251172005`) using `badge theme-success` (*Đạt*)
-  and `badge theme-warning` (*Thi lại*).
+  `tabindex="0"`) around `.table.table-striped.table-hover.align-middle` with a
+  visually hidden `<caption>`, `<thead data-bs-theme="dark">`, six
+  `th[scope="col"]` columns, and five student rows (`2251172001`–`2251172005`)
+  using `badge theme-success` (*Đạt*) and `badge theme-warning` (*Thi lại*).
 - Inline `<script type="module">` handles active-state switching across pages
   `1`–`3` and updates `Trước` / `Sau` disabled states and `aria-current="page"`.
-- Includes `480px` padding adjustments, dark mode card surface, and
+- Includes `480px` padding adjustments, dark mode (`color-scheme: dark`, striped
+  table, and pagination link contrast including muted disabled links), and
   reduced-motion support.
 
 ## Directory
