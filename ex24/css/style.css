@@ -15,6 +15,7 @@
     --accent-text: #ffffff;
     --accent-shadow: rgba(79, 70, 229, 0.22);
     --card-shadow: rgba(15, 23, 42, 0.08);
+    --hot-offset: -10px;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -94,7 +95,7 @@ body {
 
 .plan.hot {
     border: 2px solid var(--accent);
-    transform: translateY(-10px);
+    transform: translateY(var(--hot-offset));
     box-shadow: 0 18px 36px var(--accent-shadow);
 }
 
@@ -163,8 +164,12 @@ body {
 }
 
 @media (hover: hover) {
-    .plan:not(.hot):hover {
+    .plan:hover {
         transform: translateY(-4px);
+    }
+
+    .plan.hot:hover {
+        transform: translateY(calc(var(--hot-offset) - 4px));
     }
 
     .nut:hover {
@@ -187,6 +192,7 @@ body {
     }
 
     .plan.hot {
+        --hot-offset: 0px;
         transform: none;
     }
 }
