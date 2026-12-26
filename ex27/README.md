@@ -7,15 +7,18 @@ Course exercise "Bài 27": a responsive travel showcase built with
 `<details>` Accordion.
 
 - 3-column destination grid (`.row.g-7`, `.sm:col-6.lg:col-4`) featuring
-  *Hang Sơn Đoòng*, *Đồng bằng sông Cửu Long*, and *Động Phong Nha* with
-  `175px` `object-fit: cover` images and full-width `Chi tiết` buttons.
+  `<article class="card ...">` items with `aria-labelledby` for
+  *Hang Sơn Đoòng*, *Đồng bằng sông Cửu Long*, and *Động Phong Nha*,
+  `175px` `object-fit: cover` images (`160px` at `<= 480px`), and full-width
+  `Chi tiết` buttons.
 - Clicking `Chi tiết` opens `<dialog class="dialog" id="md">` via
   `data-bs-toggle="dialog"`, updates `#mdTitle` and `#mdBody` on
   `show.bs.dialog`, and clears them when the dialog closes.
 - Exclusive FAQ accordion (`div.accordion.theme-primary#ac`) built with two
   `<details class="accordion-item" name="ac">` panels (`Kinh nghiệm du lịch`
   open by default, `Chi phí dự kiến` closed).
-- Includes `480px` mobile sizing, dark mode surfaces, and reduced-motion rules.
+- Includes `480px` mobile sizing (`--card-img-height-mobile`), dark mode
+  (`color-scheme: dark` and muted text), and reduced-motion rules.
 
 ## Directory
 
