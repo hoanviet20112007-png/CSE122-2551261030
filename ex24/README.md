@@ -9,13 +9,17 @@ pure HTML5, CSS Grid, and Flexbox (no Bootstrap).
   3-column grid (`repeat(3, 1fr)`): **Starter** (`0 đ`), **Pro** (`499 k/tháng`,
   includes **Bootstrap 6**), and **Team** (`1.2 tr/tháng`).
 - The highlighted middle card (`.plan.hot`) uses a `2px solid #4f46e5` border,
-  `transform: translateY(-10px)`, indigo drop shadow `rgba(79, 70, 229, 0.22)`,
-  and a solid `#4f46e5` button.
-- Each card uses column Flexbox with `.quyen-loi { flex: 1; }` and matching
-  `id` anchors (`#starter`, `#pro`, `#team`) so all three CTA buttons align
-  evenly and resolve cleanly.
-- Responsive breakpoints at `768px` (stacks to 1 column and removes `translateY`
-  on `.plan.hot`) and `480px`, plus dark mode and reduced-motion support.
+  `transform: translateY(var(--hot-offset))` (`-10px` on desktop, `0px` at
+  `<= 768px`), indigo drop shadow `rgba(79, 70, 229, 0.22)`, and a solid
+  `#4f46e5` button.
+- Each card uses column Flexbox with `.quyen-loi { flex: 1; }`, `aria-labelledby`
+  linked to its heading, and matching `id` anchors (`#starter`, `#pro`, `#team`)
+  so all three CTA buttons align evenly and resolve cleanly.
+- All three cards (including `.plan.hot`) lift by `-4px` on hover via CSS
+  transitions when `(hover: hover)` matches.
+- Responsive breakpoints at `768px` (stacks to 1 column and resets
+  `--hot-offset` to `0px`) and `480px`, plus dark mode (`color-scheme: dark`)
+  and reduced-motion support.
 
 ## Directory
 
@@ -40,8 +44,9 @@ Open `index.html` in Chrome or Edge. No build step and no external libraries.
 
 ## Usage
 
-Open `index.html` to compare the three plans, hover over standard cards for the
-subtle lift animation, and resize below `768px` to verify the stacked layout.
+Open `index.html` to compare the three plans, hover over any card (including the
+highlighted Pro plan) for the lift animation, and resize below `768px` to verify
+the stacked layout.
 
 ## Screenshot
 
