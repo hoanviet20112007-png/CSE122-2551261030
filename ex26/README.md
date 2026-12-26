@@ -11,11 +11,12 @@ JavaScript.
   `<h1 class="fs-lg fw-bold mb-0">`.
 - Uses Bootstrap 6 form utilities: `.row.g-5`, `.md:col-6`, `.form-field`,
   `<select class="form-control">`, native `.radio` / `.check` inputs,
-  `role="radiogroup"`, `btn-solid theme-secondary` / `theme-success`, and
-  `data-bs-validate`.
-- `js/script.js` trims inputs, checks `checkValidity()`, displays the formatted
-  confirmation message in `#ketQua` (`.alert.theme-success`, `aria-live="polite"`),
-  and clears/hides the alert on form reset.
+  `role="radiogroup"`, `autocomplete="name"` / `autocomplete="email"`,
+  `btn-solid theme-secondary` / `theme-success`, and `data-bs-validate`.
+- `js/script.js` (loaded with `defer`) trims inputs, checks `checkValidity()`,
+  displays the formatted confirmation message in `#ketQua`
+  (`.alert.theme-success`, `aria-live="polite"`), and clears/hides the alert on
+  form reset.
 - Includes `480px` mobile adjustments, dark mode (`color-scheme: dark`, visible
   unchecked borders, light `<select>` chevron), and reduced-motion support.
 
